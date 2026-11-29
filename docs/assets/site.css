@@ -25,6 +25,15 @@
   margin-bottom: 0;
 }
 
+.markdown-section .lms-register-alert ol {
+  margin: 0.5rem 0 0;
+  padding-left: 1.35rem;
+}
+
+.markdown-section .lms-register-alert li {
+  margin: 0.35rem 0;
+}
+
 .markdown-section .lms-register-alert a {
   color: #a40e26;
   font-weight: 700;
@@ -34,6 +43,26 @@
 
 .markdown-section .lms-register-alert a:hover {
   color: #cf222e;
+}
+
+.markdown-section .lms-register-alert a.lms-moodle-btn {
+  display: inline-block;
+  margin-left: 0.15rem;
+  padding: 0.2rem 0.65rem;
+  border: 1px solid #a40e26;
+  border-radius: 6px;
+  background: #fff;
+  color: #a40e26;
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.35;
+  text-decoration: none;
+  vertical-align: baseline;
+}
+
+.markdown-section .lms-register-alert a.lms-moodle-btn:hover {
+  background: #a40e26;
+  color: #fff;
 }
 
 .sidebar > h1.app-name a {
