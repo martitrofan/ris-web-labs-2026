@@ -477,6 +477,18 @@
   width: 3.2rem;
 }
 
+.sb-table th.sb-shown,
+.sb-table td.sb-shown {
+  width: 5.5rem;
+  white-space: nowrap;
+}
+
+.sb-labcheck-extra {
+  margin-left: 0.35rem;
+  padding-left: 0.55rem;
+  border-left: 1px solid #d0d7de;
+}
+
 .sb-fio {
   min-width: 12rem;
 }

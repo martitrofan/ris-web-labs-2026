@@ -31,7 +31,8 @@
     group: '',
     statuses: [],
     visibleLabs: null,
-    defaultLabs: null
+    defaultLabs: null,
+    showShownCol: true
   };
 
   function groupsOf(students) {
@@ -68,6 +69,13 @@
       escapeHtml(short) +
       '</span>'
     );
+  }
+
+  function shownChip(shown) {
+    if (shown) {
+      return '<span class="sb-chip sb-ok" title="показано преподавателю">да</span>';
+    }
+    return '<span class="sb-chip sb-miss" title="ещё не показано преподавателю">нет</span>';
   }
 
   function countBits(students, lab) {
@@ -193,6 +201,12 @@
       );
     }).join('');
 
+    labChecks +=
+      '<label class="sb-labcheck sb-labcheck-extra">' +
+      '<input type="checkbox" id="sb-shown-col"' +
+      (state.showShownCol ? ' checked' : '') +
+      '> показано преподавателю</label>';
+
     var statusChecks = STATUS_FILTERS.map(function (st) {
       var on = (state.statuses || []).indexOf(st) !== -1;
       return (
@@ -214,6 +228,9 @@
         return '<th class="sb-lab">' + escapeHtml(labels[lab] || lab) + '</th>';
       })
       .join('');
+    if (state.showShownCol) {
+      headLabs += '<th class="sb-lab sb-shown">показано</th>';
+    }
 
     var body = rows
       .map(function (s) {
@@ -222,6 +239,9 @@
             return '<td class="sb-lab">' + chip(normStatus((s.labs || {})[lab])) + '</td>';
           })
           .join('');
+        if (state.showShownCol) {
+          cells += '<td class="sb-lab sb-shown">' + shownChip(!!s.shownToTeacher) + '</td>';
+        }
         var name = s.url
           ? '<a href="' + escapeAttr(s.url) + '" target="_blank" rel="noopener">' + escapeHtml(s.fio) + '</a>'
           : escapeHtml(s.fio);
@@ -237,6 +257,8 @@
       })
       .join('');
 
+    var colCount = 2 + labs.length + (state.showShownCol ? 1 : 0);
+
     root.innerHTML =
       '<div class="sb-head">' +
       '<p class="sb-meta">' +
@@ -249,7 +271,8 @@
       '<p class="sb-legend">Статусы: <span class="sb-chip sb-ok" title="принято">прин</span> принято · ' +
       '<span class="sb-chip sb-fix" title="доработать">дораб</span> доработать · ' +
       '<span class="sb-chip sb-miss" title="не сдано">нет</span> не сдано · ' +
-      '<span class="sb-chip sb-down" title="недоступен">N/A</span> недоступен</p>' +
+      '<span class="sb-chip sb-down" title="недоступен">N/A</span> недоступен · ' +
+      '<span class="sb-chip sb-ok" title="показано преподавателю">да</span>/<span class="sb-chip sb-miss" title="ещё не показано">нет</span> показано преподавателю</p>' +
       '<p class="sb-count">Показано <strong>' +
       rows.length +
       '</strong> из <strong>' +
@@ -281,7 +304,7 @@
       '<thead><tr><th>ФИО</th><th>Группа</th>' +
       headLabs +
       '</tr></thead><tbody>' +
-      (body || '<tr><td colspan="' + (2 + labs.length) + '">Нет строк по фильтру</td></tr>') +
+      (body || '<tr><td colspan="' + colCount + '">Нет строк по фильтру</td></tr>') +
       '</tbody></table></div>';
 
     bind(root);
@@ -318,6 +341,13 @@
         render();
       });
     });
+    var shownCol = root.querySelector('#sb-shown-col');
+    if (shownCol) {
+      shownCol.addEventListener('change', function () {
+        state.showShownCol = !!shownCol.checked;
+        render();
+      });
+    }
     root.querySelectorAll('input[data-status]').forEach(function (cb) {
       cb.addEventListener('change', function () {
         var next = [];
@@ -333,12 +363,14 @@
     if (allBtn) {
       allBtn.addEventListener('click', function () {
         state.visibleLabs = LABS.slice();
+        state.showShownCol = true;
         render();
       });
     }
     if (resetBtn) {
       resetBtn.addEventListener('click', function () {
         state.visibleLabs = state.defaultLabs.slice();
+        state.showShownCol = true;
         state.fio = '';
         state.group = '';
         state.statuses = [];
@@ -355,7 +387,7 @@
       return;
     }
     root.innerHTML = '<p class="sb-loading">Загрузка статусов…</p>';
-    fetch('students.json?v=45', { cache: 'no-store' })
+    fetch('students.json?v=47', { cache: 'no-store' })
       .then(function (r) {
         if (!r.ok) throw new Error('students.json ' + r.status);
         return r.json();
@@ -364,6 +396,7 @@
         state.data = data;
         state.defaultLabs = DEFAULT_LABS.slice();
         state.visibleLabs = state.defaultLabs.slice();
+        state.showShownCol = true;
         render();
       })
       .catch(function (err) {

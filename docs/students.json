@@ -36,6 +36,7 @@
       "fio": "Абдуллина Айсылу Фанисовна",
       "group": "ТРИС-1-23",
       "url": "https://github.com/aisilyabdullina/RIS_WEB",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -56,6 +57,7 @@
       "fio": "Абдуллина Алия Илдаровна",
       "group": "ТРИС-3-23",
       "url": "https://github.com/AliyaAbdyllina/zhk",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -76,6 +78,7 @@
       "fio": "Александров Максим Игоревич",
       "group": "ТРИС-1-23",
       "url": "https://github.com/makalekov/Aleksandrov_TRIS-1-23",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -96,6 +99,7 @@
       "fio": "Алексеев Данила Андреевич",
       "group": "ТРИС-2-23",
       "url": "https://github.com/Aleshha/Lab_tris.git",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "недоступен",
         "lr2": "недоступен",
@@ -116,6 +120,7 @@
       "fio": "Архипов Даниил Сергеевич",
       "group": "ТРИС-2-23",
       "url": "https://github.com/Lolka3/ris_i_web",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -136,6 +141,7 @@
       "fio": "Бахтиева Аделина Альфредовна",
       "group": "ТРИС-3-23",
       "url": "https://github.com/bahtieva01-star/-.git",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -156,6 +162,7 @@
       "fio": "Болтенко Мария Васильевна",
       "group": "ТРИС-2-23",
       "url": "https://github.com/adjikkka/LAB_TRIS.git",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -176,6 +183,7 @@
       "fio": "Бородинский Дмитрий Анатольевич",
       "group": "ТРИС-2-23",
       "url": "https://github.com/borodinskiy67-ship-it/ris-semester-project",
+      "shownToTeacher": true,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -196,6 +204,7 @@
       "fio": "Валиуллина Сюмбель Шаукатовна",
       "group": "ТРИС-1-23",
       "url": "https://github.com/SyumbelValiullina/Valiullina-TRIS-1-23",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -216,6 +225,7 @@
       "fio": "Габдуллин Радик Азатович",
       "group": "ТРИС-1-23",
       "url": "https://github.com/gabdullinr101/ris-web-2026.git",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -236,6 +246,7 @@
       "fio": "Газизьянова Лия Шамильевна",
       "group": "ТРИС-3-23",
       "url": "https://github.com/liyamilton22/bars.git",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -256,6 +267,7 @@
       "fio": "Галялтдинов Шамиль Ильдарович",
       "group": "ТРИС-2-23",
       "url": "https://github.com/SGalyal/RIS_WEB.git",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -276,6 +288,7 @@
       "fio": "Гаранин Антон Алексеевич",
       "group": "ТРИС-1-23",
       "url": "https://github.com/antongaranin223/RIS_Garanin_Anton_TRIS-1-23",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -296,6 +309,7 @@
       "fio": "Гильфанов Искандер Ленарович",
       "group": "ТРИС-3-23",
       "url": "https://github.com/FranklinTheNarrator/B.A.R.S..git",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "недоступен",
         "lr2": "недоступен",
@@ -316,6 +330,7 @@
       "fio": "Гимазетдинова Камиля Равилевна",
       "group": "ТРИС-1-23",
       "url": "https://github.com/Belf-Befa/Gimazetdinova-K-R",
+      "shownToTeacher": true,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -336,6 +351,7 @@
       "fio": "Дудин Семен Дмитриевич",
       "group": "ТРИС-2-23",
       "url": "https://github.com/Simon635/my-project",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -356,6 +372,7 @@
       "fio": "Ефимов Александр Сергеевич",
       "group": "ТРИС-2-23",
       "url": "https://github.com/omgwikee/license",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "не сдано",
@@ -376,6 +393,7 @@
       "fio": "Закиров Рамзиль Ангамович",
       "group": "ТРИС-2-23",
       "url": "https://github.com/Chramz/ris-web-labs-2026",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -396,6 +414,7 @@
       "fio": "Илюшин Александр Романович",
       "group": "ТРИС-1-23",
       "url": "https://github.com/Alex-Ilush/ris-web-2026",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -416,6 +435,7 @@
       "fio": "Исмагилов Салават Ринатович",
       "group": "ТРИС-2-23",
       "url": "https://github.com/A9Line/lab-web-2026",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -436,6 +456,7 @@
       "fio": "Калоша Анастасия Андреевна",
       "group": "ТРИС-2-23",
       "url": "https://github.com/Nastyaryzik/ris-web-lab1.git",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -456,6 +477,7 @@
       "fio": "Карабаев Андрей Маратович",
       "group": "ТРИС-1-23",
       "url": "https://github.com/lxnqwty/web-labs",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -476,6 +498,7 @@
       "fio": "Карамов Марсель Айратович",
       "group": "ТРИС-3-23",
       "url": "https://github.com/MarselKaramov/WEB-university",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -496,6 +519,7 @@
       "fio": "Карпухин Никита Дмитриевич",
       "group": "ТРИС-3-23",
       "url": "https://github.com/nikitqa-wayne/labs",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "не сдано",
@@ -516,6 +540,7 @@
       "fio": "Кириллова Анна Сергеевна",
       "group": "ТРИС-1-23",
       "url": "https://github.com/Anniakir/project-tasks",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -536,6 +561,7 @@
       "fio": "Крец Мария Романовна",
       "group": "ТРИС-1-23",
       "url": "https://github.com/mariyaty/ris-lab-vacation-planning.git",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -556,6 +582,7 @@
       "fio": "Куликова Алеся (новая ссылка)",
       "group": "ТРИС-3-23",
       "url": "https://github.com/Ales-nym/Labs-BG.git",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -576,6 +603,7 @@
       "fio": "Макарцева Анастасия Андреевна",
       "group": "ТРИС-2-23",
       "url": "https://github.com/nastyamakartseva-cloud/TRIS-2-23_MakartsevaAA",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "не сдано",
@@ -596,6 +624,7 @@
       "fio": "Молозинова Анна Викторовна",
       "group": "ТРИС-3-23",
       "url": "https://github.com/AnnaMolozinova/equipment-repair",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -616,6 +645,7 @@
       "fio": "Назмутдинов Азат Алмазович",
       "group": "ТРИС-1-23",
       "url": "https://gitlab.com/Aligarh1495/web_barsgroup/-/tree/main?ref_type=heads",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -636,6 +666,7 @@
       "fio": "Огурцов Егор Алексеевич",
       "group": "ТРИС-3-23",
       "url": "https://github.com/OGRTSV/RIS-and-WEB-LR",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -656,6 +687,7 @@
       "fio": "Пантин Данил Денисович",
       "group": "ТРИС-2-23",
       "url": "https://github.com/fewste718/ris-web-2026",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -676,6 +708,7 @@
       "fio": "Петров Егор Васильевич",
       "group": "ТРИС-2-23",
       "url": "https://github.com/gi29481217581275s/gislablibrary123123321k",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -696,6 +729,7 @@
       "fio": "Пономарева Елизавета Ивановна",
       "group": "ТРИС-3-23",
       "url": "https://github.com/Ashiork/emergency_requests",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -716,6 +750,7 @@
       "fio": "Правосудов Артем Андреевич",
       "group": "ТРИС-2-23",
       "url": "https://github.com/nagash111/ris-web-labs",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "не сдано",
@@ -736,6 +771,7 @@
       "fio": "Рузиев Рустам Валерьевич",
       "group": "ТРИС-3-23",
       "url": "https://github.com/theruziev19/ris-web-2026_Ruziev_Rustam",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "не сдано",
@@ -756,6 +792,7 @@
       "fio": "Сайфуллин Дамир Робертович",
       "group": "ТРИС-3-23",
       "url": "https://github.com/bobchik1/pep",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -776,6 +813,7 @@
       "fio": "Сайфуллин Руслан Евгеньевич",
       "group": "ТРИС-1-23",
       "url": "https://gitlab.com/ruslll2348/web_ris_tris",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "доработать",
         "lr2": "не сдано",
@@ -796,6 +834,7 @@
       "fio": "Салахов Амир Рузилевич",
       "group": "ТРИС-3-23",
       "url": "https://github.com/ammiirr-hash/auditorium-booking.git",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -816,6 +855,7 @@
       "fio": "Сафин Ринат Маратович",
       "group": "ТРИС-3-23",
       "url": "https://github.com/RInat141/WEB.git",
+      "shownToTeacher": true,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -836,6 +876,7 @@
       "fio": "Сахмантиев Никита Русланович",
       "group": "ТРИС-2-23",
       "url": "https://github.com/Namergo/SahmantievLab/tree/main",
+      "shownToTeacher": true,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -856,6 +897,7 @@
       "fio": "Суржиков Никита Сергеевич",
       "group": "ТРИС-3-23",
       "url": "https://github.com/nisurzh/payment-system",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -876,6 +918,7 @@
       "fio": "Тухбатуллин Булат Айдарович",
       "group": "ТРИС-1-23",
       "url": "https://github.com/bulatt57/RIS_Web",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -896,6 +939,7 @@
       "fio": "Тухватуллин Арслан Русланович",
       "group": "ТРИС-1-23",
       "url": "https://github.com/jarmenyu/ris-web-2026",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "не сдано",
@@ -916,6 +960,7 @@
       "fio": "Тухватуллин Исмиал",
       "group": "ТРИС-3-23",
       "url": "https://github.com/ISMA52228/BarsGR.git",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -936,6 +981,7 @@
       "fio": "Хабибуллин Ильназ Марсович",
       "group": "ТРИС-3-23",
       "url": "https://github.com/marsovichh/WEB.git",
+      "shownToTeacher": true,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -956,6 +1002,7 @@
       "fio": "Хаким Зохра Салсабиль",
       "group": "ТРИС-2-23",
       "url": "https://github.com/zehrasellhkm-create/First-Semester-",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -976,6 +1023,7 @@
       "fio": "Хасаншина Лейсан Саматовна",
       "group": "ТРИС-3-23",
       "url": "https://github.com/samatoovnaa/labBars.git",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -996,6 +1044,7 @@
       "fio": "Чам Кебба",
       "group": "ТРИС-2-23",
       "url": "https://github.com/kebba187/kgeu-knowledge-base",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -1016,6 +1065,7 @@
       "fio": "Чу Хоанг Лонг",
       "group": "ТРИС-1-23",
       "url": "https://github.com/L1llong/library-web-app/tree/main",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -1036,6 +1086,7 @@
       "fio": "Чудновская Яна Владимировна",
       "group": "ТРИС-3-23",
       "url": "https://github.com/cudnovskaaana-dev/-_-_--3-23.git",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -1056,6 +1107,7 @@
       "fio": "Шайхутдинова Алина Айратовна",
       "group": "ТРИС-3-23",
       "url": "https://github.com/alllinnnaaa/ris-web-2026.git",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -1076,6 +1128,7 @@
       "fio": "Шарифьянова Дилара Вагизовна",
       "group": "ТРИС-3-23",
       "url": "https://github.com/Dilara2709/dilaras.git",
+      "shownToTeacher": true,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -1096,6 +1149,7 @@
       "fio": "Шафиков Тимур Фидаилевич",
       "group": "ТРИС-3-23",
       "url": "https://github.com/TimSyntaxis/AkBarsSystem",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -1116,6 +1170,7 @@
       "fio": "Югин Артем Игоревич",
       "group": "ТРИС-2-23",
       "url": "https://github.com/milkaartem/ris-web-labs",
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
