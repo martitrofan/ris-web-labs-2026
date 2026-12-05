@@ -244,7 +244,7 @@
           "label": "Шаблон: матрица ролей"
         }
       ],
-      "phase": "current"
+      "phase": "done"
     },
     {
       "id": "12",
@@ -263,7 +263,7 @@
           "label": "Карточка (теория)"
         }
       ],
-      "phase": "todo"
+      "phase": "done"
     },
     {
       "id": "13",
@@ -290,7 +290,7 @@
           "label": "Шаблон: курсовая"
         }
       ],
-      "phase": "todo"
+      "phase": "current"
     }
   ]
 }
