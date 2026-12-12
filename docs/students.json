@@ -57,7 +57,7 @@
       "fio": "Абдуллина Алия Илдаровна",
       "group": "ТРИС-3-23",
       "url": "https://github.com/AliyaAbdyllina/zhk",
-      "shownToTeacher": true,
+      "shownToTeacher": false,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
