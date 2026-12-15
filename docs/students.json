@@ -1128,7 +1128,7 @@
       "fio": "Чам Кебба",
       "group": "ТРИС-2-23",
       "url": "https://github.com/kebba187/kgeu-knowledge-base",
-      "shownToTeacher": false,
+      "shownToTeacher": true,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
