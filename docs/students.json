@@ -204,7 +204,7 @@
       "fio": "Валиуллина Сюмбель Шаукатовна",
       "group": "ТРИС-1-23",
       "url": "https://github.com/SyumbelValiullina/Valiullina-TRIS-1-23",
-      "shownToTeacher": false,
+      "shownToTeacher": true,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -309,7 +309,7 @@
       "fio": "Гаранин Антон Алексеевич",
       "group": "ТРИС-1-23",
       "url": "https://github.com/antongaranin223/RIS_Garanin_Anton_TRIS-1-23",
-      "shownToTeacher": false,
+      "shownToTeacher": true,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -1023,7 +1023,7 @@
       "fio": "Тухватуллин Арслан Русланович",
       "group": "ТРИС-1-23",
       "url": "https://github.com/jarmenyu/ris-web-2026",
-      "shownToTeacher": false,
+      "shownToTeacher": true,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
