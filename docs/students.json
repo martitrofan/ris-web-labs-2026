@@ -288,7 +288,7 @@
       "fio": "Галялтдинов Шамиль Ильдарович",
       "group": "ТРИС-2-23",
       "url": "https://github.com/SGalyal/RIS_WEB.git",
-      "shownToTeacher": false,
+      "shownToTeacher": true,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -582,7 +582,7 @@
       "fio": "Карпухин Никита Дмитриевич",
       "group": "ТРИС-3-23",
       "url": "https://github.com/nikitqa-wayne/labs",
-      "shownToTeacher": false,
+      "shownToTeacher": true,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -603,7 +603,7 @@
       "fio": "Кириллова Анна Сергеевна",
       "group": "ТРИС-1-23",
       "url": "https://github.com/Anniakir/project-tasks",
-      "shownToTeacher": false,
+      "shownToTeacher": true,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -645,7 +645,7 @@
       "fio": "Крец Мария Романовна",
       "group": "ТРИС-1-23",
       "url": "https://github.com/mariyaty/ris-lab-vacations-planning",
-      "shownToTeacher": false,
+      "shownToTeacher": true,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -1233,7 +1233,7 @@
       "fio": "Чу Хоанг Лонг",
       "group": "ТРИС-1-23",
       "url": "https://github.com/L1llong/library-web-app/tree/main",
-      "shownToTeacher": false,
+      "shownToTeacher": true,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -1254,7 +1254,7 @@
       "fio": "Чудновская Яна Владимировна",
       "group": "ТРИС-3-23",
       "url": "https://github.com/cudnovskaaana-dev/-_-_--3-23.git",
-      "shownToTeacher": false,
+      "shownToTeacher": true,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
