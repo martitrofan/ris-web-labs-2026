@@ -225,6 +225,141 @@
   background: #ffe5e5;
 }
 
+/* Вопросы к экзамену */
+.markdown-section .lms-register-alert .exam-news {
+  border-top: 1px solid #e8b5b7;
+  margin-top: 0.8rem;
+  padding-top: 0.7rem;
+}
+
+.sidebar-nav .labs-menu .labs-menu-exam {
+  margin: 0.45rem 0.65rem 0.75rem 0.25rem;
+}
+
+.sidebar-nav .labs-menu .labs-menu-exam > a {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.65rem 0.8rem;
+  border-radius: 6px;
+  background: var(--theme-color);
+  color: #fff;
+  font-weight: 600;
+}
+
+.sidebar-nav .labs-menu .labs-menu-exam > a:hover,
+.sidebar-nav .labs-menu .labs-menu-exam > a:focus-visible,
+.sidebar-nav .labs-menu .labs-menu-exam.active > a {
+  background: #12375c;
+}
+
+.sidebar-nav .labs-menu .labs-menu-exam.active > a {
+  box-shadow: inset 4px 0 #f6bd49;
+}
+
+#exam-tools {
+  background: #f5f8fc;
+  border: 1px solid #d0dbe6;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+#exam-tools .exam-fields,
+#exam-tools .exam-status {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+#exam-tools .exam-status {
+  justify-content: space-between;
+  margin: 0.8rem 0 0.4rem;
+  font-size: 0.95rem;
+}
+
+#exam-tools select,
+#exam-tools input[type="search"] {
+  flex: 1 1 13rem;
+  min-width: 0;
+  max-width: 100%;
+  border: 1px solid #a6b8cb;
+  border-radius: 5px;
+  background: white;
+  color: inherit;
+  font: inherit;
+  padding: 0.6rem;
+}
+
+#exam-tools select {
+  flex: 2 1 24rem;
+}
+
+#exam-tools button {
+  padding: 0.3rem 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: var(--theme-color);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+#exam-tools button:disabled {
+  text-decoration: none;
+  color: #64748b;
+  cursor: default;
+}
+
+#exam-tools small {
+  color: #52657a;
+}
+
+.markdown-section .exam-list {
+  padding-left: 2.5rem;
+}
+
+.exam-list li {
+  position: relative;
+  padding: 0.65rem 2.25rem 0.65rem 0.25rem;
+  border-bottom: 1px solid #e6ebf0;
+  overflow-wrap: anywhere;
+}
+
+.exam-list li::marker {
+  color: var(--theme-color);
+  font-weight: 600;
+}
+
+.exam-list li code {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.exam-list input[type="checkbox"],
+#exam-tools input[type="checkbox"] {
+  width: 1.2rem;
+  height: 1.2rem;
+  vertical-align: middle;
+  accent-color: var(--theme-color);
+  cursor: pointer;
+}
+
+.exam-list input[type="checkbox"] {
+  position: absolute;
+  top: 0.7rem;
+  right: 0.25rem;
+}
+
+.exam-list li:has(:checked) {
+  background: #eff8f5;
+}
+
+#exam-tools ~ [hidden],
+.exam-list li[hidden] {
+  display: none;
+}
+
 /* --- Students status board --- */
 #students-board {
   margin-top: 0.5rem;

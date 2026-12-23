@@ -207,6 +207,14 @@
       (routeEquals(activePath, 'students') ? ' active' : '') +
       '"><a href="#/students" data-lab-nav="students">Статус проверки</a></li>';
 
+    html +=
+      '<li class="labs-menu-home labs-menu-exam' +
+      (routeEquals(activePath.split('?')[0], 'exam') ? ' active' : '') +
+      '"><a href="#/exam" data-lab-nav="exam">' +
+      '<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">' +
+      '<path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>' +
+      'Вопросы к экзамену</a></li>';
+
     (catalog.labs || []).forEach(function (lab) {
       if (lab.published === false) return;
       var open = isAccessible(lab);

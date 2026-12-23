@@ -29,6 +29,7 @@
     data: null,
     fio: '',
     group: '',
+    shownFilter: '',
     statuses: [],
     visibleLabs: null,
     defaultLabs: null,
@@ -50,6 +51,7 @@
     return state.data.students.filter(function (s) {
       if (state.group && s.group !== state.group) return false;
       if (q && s.fio.toLowerCase().indexOf(q) === -1) return false;
+      if (state.shownFilter && !!s.shownToTeacher !== (state.shownFilter === 'yes')) return false;
       if (want.length) {
         var hit = scope.some(function (lab) {
           return want.indexOf(normStatus((s.labs || {})[lab])) !== -1;
@@ -286,6 +288,11 @@
       '<label class="sb-field">Группа <select id="sb-group">' +
       groupOpts +
       '</select></label>' +
+      '<label class="sb-field">Показано преподавателю <select id="sb-shown-filter">' +
+      '<option value="">Все</option>' +
+      '<option value="yes">Да</option>' +
+      '<option value="no">Нет</option>' +
+      '</select></label>' +
       '<div class="sb-labs">' +
       '<div class="sb-labs-title">Статус ЛР <span class="sb-hint">(по видимым колонкам; пусто = все)</span></div>' +
       '<div class="sb-labs-row">' +
@@ -341,6 +348,13 @@
         render();
       });
     });
+    var shownFilter = root.querySelector('#sb-shown-filter');
+    shownFilter.value = state.shownFilter;
+    shownFilter.addEventListener('change', function () {
+      state.shownFilter = shownFilter.value;
+      render();
+      root.querySelector('#sb-shown-filter').focus({ preventScroll: true });
+    });
     var shownCol = root.querySelector('#sb-shown-col');
     if (shownCol) {
       shownCol.addEventListener('change', function () {
@@ -373,6 +387,7 @@
         state.showShownCol = true;
         state.fio = '';
         state.group = '';
+        state.shownFilter = '';
         state.statuses = [];
         render();
       });
