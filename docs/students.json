@@ -162,7 +162,7 @@
       "fio": "Болтенко Мария Васильевна",
       "group": "ТРИС-2-23",
       "url": "https://github.com/adjikkka/LAB_TRIS.git",
-      "shownToTeacher": false,
+      "shownToTeacher": true,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -519,7 +519,7 @@
       "fio": "Исмагилов Салават Ринатович",
       "group": "ТРИС-2-23",
       "url": "https://github.com/A9Line/lab-web-2026",
-      "shownToTeacher": false,
+      "shownToTeacher": true,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -540,7 +540,7 @@
       "fio": "Калоша Анастасия Андреевна",
       "group": "ТРИС-2-23",
       "url": "https://github.com/Nastyaryzik/ris-web-lab1.git",
-      "shownToTeacher": false,
+      "shownToTeacher": true,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -834,7 +834,7 @@
       "fio": "Петров Егор Васильевич",
       "group": "ТРИС-2-23",
       "url": "https://github.com/gi29481217581275s/gislablibrary123123321k",
-      "shownToTeacher": false,
+      "shownToTeacher": true,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -1002,7 +1002,7 @@
       "fio": "Санников Алексей Александрович",
       "group": "ТРИС-2-23",
       "url": "https://github.com/psqe/ris-web-2026",
-      "shownToTeacher": false,
+      "shownToTeacher": true,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -1191,7 +1191,7 @@
       "fio": "Хаким Зохра Салсабиль",
       "group": "ТРИС-2-23",
       "url": "https://github.com/zehrasellhkm-create/First-Semester-",
-      "shownToTeacher": false,
+      "shownToTeacher": true,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
