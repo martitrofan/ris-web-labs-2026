@@ -57,7 +57,7 @@
       "fio": "Абдуллина Алия Илдаровна",
       "group": "ТРИС-3-23",
       "url": "https://github.com/AliyaAbdyllina/zhk",
-      "shownToTeacher": false,
+      "shownToTeacher": true,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -645,7 +645,7 @@
       "fio": "Конаков Владимир Владимирович",
       "group": "ТРИС-3-23",
       "url": "https://github.com/kanekiwebcs/ris-web-2026",
-      "shownToTeacher": false,
+      "shownToTeacher": true,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -687,7 +687,7 @@
       "fio": "Куликова Алеся (новая ссылка)",
       "group": "ТРИС-3-23",
       "url": "https://github.com/Ales-nym/Labs-BG.git",
-      "shownToTeacher": false,
+      "shownToTeacher": true,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -897,7 +897,7 @@
       "fio": "Рейтер Владислав Станиславович",
       "group": "ТРИС-3-23",
       "url": "https://github.com/befellsecond-sudo/vehicle-inspection-booking",
-      "shownToTeacher": false,
+      "shownToTeacher": true,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -1353,6 +1353,27 @@
         "lr11": "доработать",
         "lr12": "доработать",
         "lr13": "доработать"
+      }
+    },
+    {
+      "fio": "Шакиров Аяз Ниязович",
+      "group": "ТРИС-3-23",
+      "url": "https://github.com/shakirovayaz-hue/is-web-app-lab1",
+      "shownToTeacher": true,
+      "labs": {
+        "lr1": "не проверено",
+        "lr2": "не проверено",
+        "lr3": "не проверено",
+        "lr4": "не проверено",
+        "lr5": "не проверено",
+        "lr6": "не проверено",
+        "lr7": "не проверено",
+        "lr8": "не проверено",
+        "lr9": "не проверено",
+        "lr10": "не проверено",
+        "lr11": "не проверено",
+        "lr12": "не проверено",
+        "lr13": "не проверено"
       }
     },
     {
