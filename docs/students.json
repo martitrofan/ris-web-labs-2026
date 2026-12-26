@@ -456,7 +456,7 @@
       "fio": "Закиров Рамзиль Ангамович",
       "group": "ТРИС-2-23",
       "url": "https://github.com/Chramz/ris-web-labs-2026",
-      "shownToTeacher": false,
+      "shownToTeacher": true,
       "labs": {
         "lr1": "доработать",
         "lr2": "принято",
@@ -477,7 +477,7 @@
       "fio": "Зарипов Вадим Рустамович",
       "group": "ТРИС-1-23",
       "url": "https://github.com/imnlck/tris-1-23-zaripov",
-      "shownToTeacher": false,
+      "shownToTeacher": true,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -571,11 +571,11 @@
         "lr6": "принято",
         "lr7": "принято",
         "lr8": "принято",
-        "lr9": "доработать",
+        "lr9": "принято",
         "lr10": "принято",
         "lr11": "принято",
-        "lr12": "доработать",
-        "lr13": "доработать"
+        "lr12": "принято",
+        "lr13": "принято"
       }
     },
     {
@@ -1128,7 +1128,7 @@
       "fio": "Тухватуллин Исмиал",
       "group": "ТРИС-3-23",
       "url": "https://github.com/ISMA52228/BarsGR.git",
-      "shownToTeacher": false,
+      "shownToTeacher": true,
       "labs": {
         "lr1": "принято",
         "lr2": "принято",
@@ -1149,7 +1149,7 @@
       "fio": "Фаррахов Роберт Ильдарович",
       "group": "ТРИС-2-23",
       "url": "https://github.com/ghostman961/ris-web-2026_Robert",
-      "shownToTeacher": false,
+      "shownToTeacher": true,
       "labs": {
         "lr1": "доработать",
         "lr2": "принято",
